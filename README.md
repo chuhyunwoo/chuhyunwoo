@@ -2,6 +2,11 @@
 ### 안녕하세요 만나서 반갑습니다.
 # 나는 지금 우송대학교에 재학중입니다.
 
+### 나의 프로젝트
+### 오늘의 한끼 앱
+웹 사이트 : https://todays-meal.onrender.com
+
+
 ### 프로젝트 소개
 ### 스마트 미러 체형 교정
 <img width="1887" height="940" alt="image" src="https://github.com/user-attachments/assets/e7c7293a-45b0-4f21-8d9b-bb104d7ba315" />
