@@ -4,17 +4,15 @@
 
 ### 나의 프로젝트
 ### 오늘의 한끼 앱
-웹 사이트 : https://todays-meal.onrender.com
+<img width="1272" height="924" alt="image" src="https://github.com/user-attachments/assets/a5cab2f3-8868-4d5b-b600-bcd144d8f761" />
 
+실행 링크  : https://todays-meal.onrender.com
+REPO 주소 : https://github.com/chuhyunwoo/Today-s-Meal.git
 
 ### 프로젝트 소개
 ### 스마트 미러 체형 교정
 <img width="1887" height="940" alt="image" src="https://github.com/user-attachments/assets/e7c7293a-45b0-4f21-8d9b-bb104d7ba315" />
 REPO 주소 : https://github.com/chuhyunwoo?tab=repositories
-
 실행 링크 : https://chuhyunwoo.github.io/SMARTEXERCISES/
 
 
-### 🚀 나의 프로젝트
-- **MBTI 검사 프로그램 REPO**: [여기를 클릭하세요](https://github.com/chuhyunwoo/2026-)
-<img width="1094" height="797" alt="image" src="https://github.com/user-attachments/assets/b235f5ae-e2a8-43ef-9d4a-23d74e065982" />
